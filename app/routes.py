@@ -1,10 +1,7 @@
 import psycopg2
-from flask import Flask, render_template, request, redirect, url_for, session, flash
-from database import get_database_connection
 from app import app
-
-app = Flask(__name__)
-app.config['SECRET_KEY'] = 'supersecretkey'
+from flask import Flask, render_template, request, redirect, url_for, session, flash
+from app.database import get_database_connection
 
 @app.route('/')
 def home():
@@ -501,6 +498,3 @@ def delete_course():
 
     flash(f'Курс "{course_name}" успешно удален!', "success")
     return redirect(url_for('courses'))
-
-if __name__ == '__main__':
-    app.run(debug=True)
