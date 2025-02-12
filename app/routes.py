@@ -1,6 +1,7 @@
 import psycopg2
 from flask import Flask, render_template, request, redirect, url_for, session, flash
 from database import get_database_connection
+from app import app
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = 'supersecretkey'
