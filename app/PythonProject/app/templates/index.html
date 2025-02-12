@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тактическая медицина</title>
+    <link rel="icon" href="{{ url_for('static', filename='images/favicon.png') }}" type="image/png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-image: url("{{ url_for('static', filename='images/background.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            margin-top: 10%;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 30px;
+            border-radius: 10px;
+            border: 2px solid #28a745;
+            box-shadow: 0 0 15px rgba(40, 167, 69, 0.8);
+        }
+        .btn-custom {
+            background-color: #28a745;
+            border-color: #218838;
+        }
+        .btn-custom:hover {
+            background-color: #218838;
+            border-color: #1e7e34;
+        }
+        .navbar {
+            background: rgba(0, 0, 0, 0.8);
+        }
+        .navbar-brand {
+            cursor: default;
+            color: white;
+            font-weight: bold;
+        }
+        .navbar-brand:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+        <span class="navbar-brand">Тактическая медицина</span>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="/login"> Вход</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <div class="container text-center">
+        <img src="{{ url_for('static', filename='images/logo.png') }}" class="img-fluid rounded mb-3" style="max-width: 150px;" alt="Military Medic">
+        <h1 class="display-4">Добро пожаловать в систему тактической медицины ВУЦ ГУАП</h1>
+        <p class="lead">Обучение оказанию первой помощи в боевых условиях</p>
+        <a href="/register" class="btn btn-custom btn-lg"> Регистрация</a>
+    </div>
+   <footer class="d-flex justify-content-between align-items-center mt-5 p-4" style="background: rgba(0, 0, 0, 0.8); color: white;">
+    <div>
+        <p><strong>Контактная информация:</strong></p>
+        <p>Email: info@guap.ru | Телефон: +7 (812) 494-70-57</p>
+        <p>Адрес: ул. Большая морская, д. 67, Санкт-Петербург, Россия</p>
+    </div>
+    <div class="d-flex align-items-center text-end">
+        <div class="me-3">
+            <p><strong>Разработчик:</strong></p>
+            <p>Позывной: TEMNIK</p>
+            <p>Контакты: ТГ: @The_NIK_TO</p>
+        </div>
+        <img src="{{ url_for('static', filename='images/dev_photo.jpg') }}" alt="Фото разработчика" class="img-fluid rounded-circle" style="max-width: 80px;">
+    </div>
+</footer>
+</body>
+</html>
